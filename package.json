@@ -1,0 +1,19 @@
+{
+  "name": "saucedemo-playwright-automation",
+  "version": "1.0.0",
+  "scripts": {
+    "test": "npx playwright test",
+    "debug": "npx playwright test --debug",
+    "headed": "npx playwright test --headed",
+    "report": "npx playwright show-report",
+    "headed:serial": "npx playwright test --headed --workers=1"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.37.0",
+    "ts-node": "^10.9.1",
+    "typescript": "^5.1.6"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.3"
+  }
+}
